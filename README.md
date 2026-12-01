@@ -90,6 +90,12 @@ What matters: your group or section, and for every session the day, start and en
 course, type (lecture, tutorial, lab) and room. Add anything that helps, such as "I am in
 section B for labs".
 
+**Have your timetable as a screenshot or PDF?** Open the
+[timetable page](https://canvas-calendar-assistant.vercel.app/timetable.html), paste your
+**GEMINI_API_KEY** from step 2, add the screenshot and your group, and press **Read my
+timetable**. It writes the sentences for you. Check every line against your real timetable
+and fix anything it got wrong before you copy it: it can misread a cell.
+
 ### 6. Create your copy
 
 1. Press this button:
@@ -171,7 +177,9 @@ two hours before.
 Your copy runs in your own Vercel account with your own keys. Each new post is sent,
 together with your timetable, to Google's Gemini API to be understood. Events are saved
 in your own Google Calendar. The connect page in step 4 passes your Google sign-in to
-Google and hands the result back to you without keeping it.
+Google and hands the result back to you without keeping it. The timetable page in step 5
+runs in your browser: it sends your screenshot straight to Gemini with your own key, and
+neither reaches the website.
 [Privacy policy](https://canvas-calendar-assistant.vercel.app/privacy.html) ·
 [Terms](https://canvas-calendar-assistant.vercel.app/terms.html)
 
@@ -186,7 +194,7 @@ Google and hands the result back to you without keeping it.
 | Telegram messages | `assistant/telegram.py` |
 | Hourly check, bot replies, setup test, Google sign-in | `api/*.py` |
 | Schedule and time limits | `vercel.json` |
-| Site, connect page and setup page | `public/` |
+| Site, connect page, timetable page and setup page | `public/` |
 
 There is no database. The assistant's small saved state lives in a hidden event on
 1 January 2000 in its own calendar.

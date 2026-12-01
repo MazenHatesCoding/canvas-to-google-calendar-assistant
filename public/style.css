@@ -134,4 +134,12 @@ ul.checks li { padding: 10px 0; border-top: 1px solid var(--line); margin: 0; }
 ul.checks strong { display: inline-block; min-width: 150px; }
 ul.checks .detail { display: block; color: var(--muted); font-size: 14px; }
 
+/* --- the timetable page --- */
+
+input[type="file"] { display: block; font: 14px system-ui, "Segoe UI", sans-serif; color: var(--muted); }
+textarea.prose { min-height: 280px; word-break: normal; overflow-wrap: anywhere; }
+ul.files { margin: 8px 0 0; }
+ul.unsure { list-style: none; padding: 0; font-family: system-ui, "Segoe UI", sans-serif; font-size: 15px; }
+ul.unsure li { padding: 8px 0; border-top: 1px solid var(--line); margin: 0; }
+
 [hidden] { display: none !important; }
